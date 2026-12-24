@@ -232,17 +232,49 @@
       <div class="border-l-2 border-slate-800 ml-3 space-y-8">
         <div class="relative pl-8">
           <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-accent"></span>
-          <span class="text-xs font-mono text-accent mb-1 block">Jan 2025</span>
+          <span class="text-xs font-mono text-accent mb-1 block">Dec 2026</span>
           <p class="text-slate-300">
-            Paper titled <strong>"Decoding Disinformation"</strong> published in <em class="text-slate-400">Applied Sciences</em>.
+            Released the Phase 3 replication package for <a class="text-accent hover:underline" href="https://github.com/Stevebankz/vla-robotics-governance-assurance" target="_blank" rel="noopener">governance gaps in vision-language-action robot safety</a>.
           </p>
         </div>
 
         <div class="relative pl-8">
           <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-slate-600"></span>
-          <span class="text-xs font-mono text-slate-500 mb-1 block">Dec 2024</span>
+          <span class="text-xs font-mono text-slate-500 mb-1 block">Dec 2025</span>
           <p class="text-slate-300">
-            Presented research on Hate Speech Detection at the <strong>ICT&KE 2024 Conference</strong>.
+            Preprint <strong>"Compressed Causal Reasoning"</strong> posted on <em class="text-slate-400">arXiv</em>.
+          </p>
+        </div>
+
+        <div class="relative pl-8">
+          <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-slate-600"></span>
+          <span class="text-xs font-mono text-slate-500 mb-1 block">Dec 2025</span>
+          <p class="text-slate-300">
+            Paper on <strong>parameter-efficient fine-tuning</strong> published in <em class="text-slate-400">Frontiers in Big Data</em>.
+          </p>
+        </div>
+
+        <div class="relative pl-8">
+          <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-slate-600"></span>
+          <span class="text-xs font-mono text-slate-500 mb-1 block">Oct 2025</span>
+          <p class="text-slate-300">
+            Paper <strong>"The brittleness of transformer feature fusion"</strong> published in <em class="text-slate-400">Results in Engineering</em>.
+          </p>
+        </div>
+
+        <div class="relative pl-8">
+          <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-slate-600"></span>
+          <span class="text-xs font-mono text-slate-500 mb-1 block">Aug 2025</span>
+          <p class="text-slate-300">
+            Paper <strong>"Decoding Disinformation"</strong> published in <em class="text-slate-400">Applied Sciences</em>.
+          </p>
+        </div>
+
+        <div class="relative pl-8">
+          <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-slate-600"></span>
+          <span class="text-xs font-mono text-slate-500 mb-1 block">Nov 2024</span>
+          <p class="text-slate-300">
+            Presented research on hate speech detection at <strong>ICT&amp;KE 2024</strong> in Bangkok.
           </p>
         </div>
       </div>
@@ -462,49 +494,50 @@
     // 3) Publication Data
     const publications = [
       {
-        title: "Decoding Disinformation: A Feature-Driven Explainable AI Approach",
-        authors: "Nwaiwu S, Jongsawat N, Tungkasthan A",
-        venue: "Applied Sciences, 2025",
+        title: "Compressed Causal Reasoning: Quantization and GraphRAG Effects on Interventional and Counterfactual Accuracy",
+        authors: "Steve Nwaiwu, Nipat Jongsawat, Anucha Tungkasthan",
+        venue: "arXiv preprint, 2025",
+        tags: ["Causality", "Quantization"],
+        links: [
+          { label: "arXiv", url: "https://arxiv.org/abs/2512.13725", icon: "ph-link" }
+        ]
+      },
+      {
+        title: "Parameter-efficient fine-tuning for low-resource text classification: a comparative study of LoRA, IA3, and ReFT",
+        authors: "Steve Nwaiwu",
+        venue: "Frontiers in Big Data, vol. 8, 2025",
+        tags: ["PEFT", "LoRA"],
+        links: [
+          { label: "DOI", url: "https://doi.org/10.3389/fdata.2025.1677331", icon: "ph-link" },
+          { label: "Code", url: "https://github.com/Stevebankz/Peft", icon: "ph-code" }
+        ]
+      },
+      {
+        title: "The brittleness of transformer feature fusion: A comparative study of model robustness in engineering misinformation detection",
+        authors: "Steve Nwaiwu, Nipat Jongsawat, Anucha Tungkasthan",
+        venue: "Results in Engineering, vol. 28, 2025",
+        tags: ["Robustness", "NLP"],
+        links: [
+          { label: "DOI", url: "https://doi.org/10.1016/j.rineng.2025.107783", icon: "ph-link" },
+          { label: "Code", url: "https://github.com/Stevebankz/Emc", icon: "ph-code" }
+        ]
+      },
+      {
+        title: "Decoding Disinformation: A Feature-Driven Explainable AI Approach to Multi-Domain Fake News Detection",
+        authors: "Steve Nwaiwu, Nipat Jongsawat, Anucha Tungkasthan",
+        venue: "Applied Sciences, vol. 15(17), 2025",
         tags: ["XAI", "Fake News"],
         links: [
           { label: "DOI", url: "https://doi.org/10.3390/app15179498", icon: "ph-link" }
         ]
       },
       {
-        title: "The brittleness of transformer feature fusion: A comparative study of model robustness",
-        authors: "Steve Nwaiwu, Nipat Jongsawat, Anucha Tungkasthan",
-        venue: "Results in Engineering, 2025",
-        tags: ["Robustness", "NLP"],
-        links: [
-          { label: "DOI", url: "https://doi.org/10.1016/j.rineng.2025.107783", icon: "ph-link" }
-        ]
-      },
-      {
         title: "Fine-Tuned BERT Model for Hate Speech Detection in Political Discourse",
-        authors: "S. Nwaiwu, N. Jongsawat, A. Tungkasthan, J. Thaloey",
+        authors: "Steve Nwaiwu, Nipat Jongsawat, Anucha Tungkasthan, Jarinya Thaloey",
         venue: "ICT&KE, 2024",
         tags: ["Hate Speech", "BERT"],
         links: [
           { label: "DOI", url: "https://doi.org/10.1109/ICTKE62841.2024.10787162", icon: "ph-link" }
-        ]
-      },
-      {
-        title: "Parameter-efficient fine-tuning for low-resource text classification",
-        authors: "Nwaiwu S",
-        venue: "Frontiers in Big Data, 2025",
-        tags: ["PEFT", "LoRA"],
-        links: [
-          { label: "DOI", url: "https://doi.org/10.3389/fdata.2025.1677331", icon: "ph-link" }
-        ]
-      },
-      // ADDED PAPER (per instruction)
-      {
-        title: "Compressed Causal Reasoning: Quantization and GraphRAG Effects on Interventional and Counterfactual Accuracy",
-        authors: "Steve Nwaiwu, Nipat Jongsawat, Anucha Tungkasthan",
-        venue: "arXiv, 2025",
-        tags: ["Causality", "GraphRAG", "Quantization"],
-        links: [
-          { label: "arXiv", url: "https://arxiv.org/abs/2512.13725", icon: "ph-link" }
         ]
       }
     ];
