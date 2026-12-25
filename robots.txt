@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stevebankz.github.io/sitemap.xml

@@ -1,640 +1,103 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1, viewport-fit=cover"
-  />
-
-  <title>Steve Nwaiwu | AI Researcher & Practitioner</title>
-  <meta name="description" content="Academic portfolio of Steve Nwaiwu, specializing in Explainable AI (XAI), Robust Machine Learning, and Neuro-symbolic reasoning." />
-  <meta name="keywords" content="Steve Nwaiwu, AI Research, XAI, NLP, Machine Learning, Robustness, Neuro-symbolic AI" />
-  <meta name="author" content="Steve Nwaiwu" />
-
-  <meta property="og:title" content="Steve Nwaiwu | AI Research Portfolio" />
-  <meta property="og:description" content="Exploring Explainable AI, robustness, and neuro-symbolic reasoning for reliable AI systems." />
-  <meta property="og:type" content="website" />
-
-  <meta name="theme-color" content="#020617" />
-
-  <!-- Tailwind -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Phosphor Icons -->
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
-
-  <!-- Schema.org (discoverability) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Steve Nwaiwu",
-    "jobTitle": "Researcher",
-    "sameAs": [
-      "https://scholar.google.com/citations?user=Ns0AbcgAAAAJ",
-      "https://www.semanticscholar.org/author/Steve-Nwaiwu/2335714424",
-      "https://github.com/Stevebankz",
-      "https://linkedin.com/in/steve0147/"
-    ]
-  }
-  </script>
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            background: '#020617', // slate-950
-            card: '#0f172a',       // slate-900
-            accent: '#38bdf8',     // sky-400
-            secondary: '#94a3b8',  // slate-400
-          },
-          animation: {
-            blob: 'blob 8s infinite',
-            floaty: 'floaty 6s ease-in-out infinite',
-          },
-          keyframes: {
-            blob: {
-              '0%': { transform: 'translate(0px, 0px) scale(1)' },
-              '33%': { transform: 'translate(20px, -35px) scale(1.06)' },
-              '66%': { transform: 'translate(-15px, 18px) scale(0.96)' },
-              '100%': { transform: 'translate(0px, 0px) scale(1)' },
-            },
-            floaty: {
-              '0%, 100%': { transform: 'translateY(0px)' },
-              '50%': { transform: 'translateY(-6px)' },
-            }
-          }
-        },
-      },
-    };
-  </script>
-
-  <style>
-    /* Make anchor jumps land below fixed header (mobile-safe) */
-    html { scroll-padding-top: 5.5rem; }
-
-    /* Custom Scrollbar */
-    ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: #020617; }
-    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: #38bdf8; }
-
-    /* Fade-in sections */
-    .fade-section {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-    }
-    .fade-section.visible { opacity: 1; transform: translateY(0); }
-
-    /* Nav active */
-    .nav-link.active { color: #38bdf8; font-weight: 600; }
-
-    /* Mobile menu (iOS-safe): use display toggling rather than pointer-events tricks */
-    .mobile-menu { display: none; }
-    .mobile-menu.open { display: block; }
-
-    /* Reduce motion support */
-    @media (prefers-reduced-motion: reduce) {
-      .fade-section { transition: none; transform: none; }
-      .animate-blob, .animate-floaty { animation: none !important; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steve Nwaiwu — AI Research & Decision Intelligence</title>
+<meta name="description" content="Steve Nwaiwu, AI researcher and PhD student at Walailak University. Research in trustworthy AI, machine learning, financial decision intelligence and AI governance.">
+<meta name="theme-color" content="#f8f7f4">
+<meta property="og:title" content="Steve Nwaiwu — AI Research & Decision Intelligence">
+<meta property="og:description" content="Research on reliable intelligent systems for complex, high-stakes decisions.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stevebankz.github.io/">
+<meta property="og:image" content="https://stevebankz.github.io/portrait.webp">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://stevebankz.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Steve Nwaiwu","url":"https://stevebankz.github.io/","image":"https://stevebankz.github.io/portrait.webp","jobTitle":"AI Researcher and PhD Student","affiliation":{"@type":"CollegeOrUniversity","name":"Walailak University"},"sameAs":["https://scholar.google.com/citations?user=Ns0AbcgAAAAJ","https://www.semanticscholar.org/author/Steve-Nwaiwu/2335714424","https://github.com/Stevebankz","https://linkedin.com/in/steve0147/"]}</script>
 </head>
-
-<body class="bg-background text-slate-100 min-h-screen relative overflow-x-hidden selection:bg-accent selection:text-slate-900">
-
-  <!-- Ambient background blobs (responsive + motion-safe) -->
-  <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
-    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[70vw] h-[70vw] max-w-[420px] max-h-[420px] bg-blue-500/10 rounded-full mix-blend-screen filter blur-3xl opacity-30 motion-safe:animate-blob"></div>
-    <div class="absolute top-10 right-1/4 w-[55vw] h-[55vw] max-w-[380px] max-h-[380px] bg-cyan-500/10 rounded-full mix-blend-screen filter blur-3xl opacity-25 motion-safe:animate-blob" style="animation-delay: 2s;"></div>
-    <div class="absolute -bottom-40 left-1/3 w-[60vw] h-[60vw] max-w-[420px] max-h-[420px] bg-purple-500/10 rounded-full mix-blend-screen filter blur-3xl opacity-25 motion-safe:animate-blob" style="animation-delay: 4s;"></div>
-  </div>
-
-  <!-- Header -->
-  <header class="fixed top-0 w-full z-40 bg-background/85 backdrop-blur-md border-b border-slate-800 transition-all duration-300">
-    <div class="max-w-5xl mx-auto flex items-center justify-between px-4 py-2 sm:py-3">
-      <a href="#about" class="font-semibold tracking-tight hover:text-accent transition flex items-center gap-2">
-        <span class="text-slate-100">Steve Nwaiwu</span>
-        <span class="hidden sm:inline text-accent text-xs uppercase tracking-widest border border-slate-700 rounded px-2 py-0.5">
-          Researcher
-        </span>
-        <span class="hidden sm:inline text-xs uppercase tracking-widest border border-accent/40 text-accent rounded px-2 py-0.5">
-          Open to PhD Collaboration
-        </span>
-      </a>
-
-      <nav class="hidden md:flex gap-6 text-sm font-medium text-slate-400">
-        <a href="#about" class="nav-link hover:text-accent transition">About</a>
-        <a href="#news" class="nav-link hover:text-accent transition">News</a>
-        <a href="#research" class="nav-link hover:text-accent transition">Interests</a>
-        <a href="#directions" class="nav-link hover:text-accent transition">Directions</a>
-        <a href="#publications" class="nav-link hover:text-accent transition">Publications</a>
-        <a href="#contact" class="nav-link hover:text-accent transition">Contact</a>
-      </nav>
-
-      <button id="menuBtn" class="md:hidden text-slate-300 hover:text-accent" aria-label="Open Menu" aria-expanded="false" aria-controls="mobileMenu">
-        <i class="ph ph-list text-2xl"></i>
-      </button>
-    </div>
-
-    <!-- Mobile menu -->
-    <div id="mobileMenu" class="mobile-menu md:hidden border-t border-slate-800 bg-background/95 backdrop-blur-md">
-      <div class="max-w-5xl mx-auto px-4 py-3 flex flex-col gap-3 text-sm font-medium text-slate-300">
-        <a href="#about" class="nav-link hover:text-accent transition">About</a>
-        <a href="#news" class="nav-link hover:text-accent transition">News</a>
-        <a href="#research" class="nav-link hover:text-accent transition">Interests</a>
-        <a href="#directions" class="nav-link hover:text-accent transition">Directions</a>
-        <a href="#publications" class="nav-link hover:text-accent transition">Publications</a>
-        <a href="#contact" class="nav-link hover:text-accent transition">Contact</a>
-      </div>
-    </div>
-  </header>
-
-  <main class="pt-20">
-
-    <!-- ABOUT / HERO -->
-    <section id="about" class="scroll-mt-24 max-w-5xl mx-auto px-4 py-14 sm:py-24 fade-section">
-      <div class="flex flex-col md:flex-row items-center md:items-start gap-10">
-
-        <div class="relative group motion-safe:animate-floaty">
-          <div class="absolute -inset-1 bg-gradient-to-r from-cyan-400 to-blue-600 rounded-full blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200"></div>
-          <img
-            src="your-photo.jpg"
-            alt="Steve Nwaiwu Portrait"
-            class="relative w-32 h-32 sm:w-40 sm:h-40 rounded-full object-cover border-2 border-slate-800 shadow-2xl"
-          />
-        </div>
-
-        <div class="flex-1 text-center md:text-left">
-          <h1 class="text-3xl sm:text-5xl font-bold tracking-tight mb-3 text-white">
-            Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-500">Steve</span>.
-          </h1>
-
-          <p class="text-sm text-slate-400 font-mono mb-5">
-            AI Researcher · Explainable AI · Robust NLP · Neuro-Symbolic Reasoning
-          </p>
-
-          <!-- UPDATED INTRODUCTORY TEXT (per instruction) -->
-          <p class="text-base sm:text-lg text-slate-300 mb-6 leading-relaxed max-w-2xl mx-auto md:mx-0">
-            Interdisciplinary research at the intersection of artificial intelligence, social systems, and public policy, including
-            causal and explainable multimodal AI; fairness and accountability in disaster-response and high-stakes decision
-            systems; robust and adversarial-resistant learning; misinformation and harmful content in online environments;
-            vision–language modeling; counterfactual reasoning; and trustworthy, human-centered AI for socially vulnerable
-            populations.
-          </p>
-
-          <div class="flex flex-wrap justify-center md:justify-start gap-3 mt-6">
-            <a href="cv.pdf" download class="flex items-center gap-2 px-5 py-2.5 rounded-full bg-slate-100 text-slate-900 font-semibold text-sm hover:bg-white hover:scale-105 transition transform">
-              <i class="ph-bold ph-download-simple"></i> Download CV
-            </a>
-
-            <a href="mailto:nwaiwuchinonsosteve@gmail.com" class="flex items-center gap-2 px-5 py-2.5 rounded-full border border-slate-700 text-slate-300 text-sm hover:border-accent hover:text-accent hover:bg-accent/5 transition">
-              <i class="ph-bold ph-envelope"></i> Contact Me
-            </a>
-
-            <div class="flex items-center gap-2 px-2 text-slate-500">
-              <a href="https://scholar.google.com/citations?user=Ns0AbcgAAAAJ" target="_blank" class="p-2 hover:text-white transition" aria-label="Google Scholar" rel="noopener">
-                <i class="ph-fill ph-graduation-cap text-xl"></i>
-              </a>
-              <a href="https://www.semanticscholar.org/author/Steve-Nwaiwu/2335714424" target="_blank" class="p-2 hover:text-white transition" aria-label="Semantic Scholar" rel="noopener">
-                <i class="ph-fill ph-book-open text-xl"></i>
-              </a>
-              <a href="https://github.com/Stevebankz" target="_blank" class="p-2 hover:text-white transition" aria-label="GitHub" rel="noopener">
-                <i class="ph-fill ph-github-logo text-xl"></i>
-              </a>
-              <a href="https://linkedin.com/in/steve0147/" target="_blank" class="p-2 hover:text-white transition" aria-label="LinkedIn" rel="noopener">
-                <i class="ph-fill ph-linkedin-logo text-xl"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="mt-8 flex flex-wrap justify-center md:justify-start gap-2">
-            <span class="text-xs px-3 py-1 rounded-full border border-slate-800 bg-slate-900/40 text-slate-300">XAI</span>
-            <span class="text-xs px-3 py-1 rounded-full border border-slate-800 bg-slate-900/40 text-slate-300">Robustness</span>
-            <span class="text-xs px-3 py-1 rounded-full border border-slate-800 bg-slate-900/40 text-slate-300">NLP</span>
-            <span class="text-xs px-3 py-1 rounded-full border border-slate-800 bg-slate-900/40 text-slate-300">Neuro-Symbolic AI</span>
-            <span class="text-xs px-3 py-1 rounded-full border border-slate-800 bg-slate-900/40 text-slate-300">Hate Speech Detection</span>
-            <span class="text-xs px-3 py-1 rounded-full border border-slate-800 bg-slate-900/40 text-slate-300">Online Aggression</span>
-            <span class="text-xs px-3 py-1 rounded-full border border-slate-800 bg-slate-900/40 text-slate-300">Misinformation</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- NEWS -->
-    <section id="news" class="scroll-mt-24 max-w-5xl mx-auto px-4 py-12 fade-section">
-      <h2 class="flex items-center gap-2 text-2xl font-semibold mb-6 text-slate-100">
-        <i class="ph-duotone ph-megaphone text-accent"></i> Recent Updates
-      </h2>
-
-      <div class="border-l-2 border-slate-800 ml-3 space-y-8">
-        <div class="relative pl-8">
-          <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-accent"></span>
-          <span class="text-xs font-mono text-accent mb-1 block">Dec 2026</span>
-          <p class="text-slate-300">
-            Released the Phase 3 replication package for <a class="text-accent hover:underline" href="https://github.com/Stevebankz/vla-robotics-governance-assurance" target="_blank" rel="noopener">governance gaps in vision-language-action robot safety</a>.
-          </p>
-        </div>
-
-        <div class="relative pl-8">
-          <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-slate-600"></span>
-          <span class="text-xs font-mono text-slate-500 mb-1 block">Dec 2025</span>
-          <p class="text-slate-300">
-            Preprint <strong>"Compressed Causal Reasoning"</strong> posted on <em class="text-slate-400">arXiv</em>.
-          </p>
-        </div>
-
-        <div class="relative pl-8">
-          <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-slate-600"></span>
-          <span class="text-xs font-mono text-slate-500 mb-1 block">Dec 2025</span>
-          <p class="text-slate-300">
-            Paper on <strong>parameter-efficient fine-tuning</strong> published in <em class="text-slate-400">Frontiers in Big Data</em>.
-          </p>
-        </div>
-
-        <div class="relative pl-8">
-          <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-slate-600"></span>
-          <span class="text-xs font-mono text-slate-500 mb-1 block">Oct 2025</span>
-          <p class="text-slate-300">
-            Paper <strong>"The brittleness of transformer feature fusion"</strong> published in <em class="text-slate-400">Results in Engineering</em>.
-          </p>
-        </div>
-
-        <div class="relative pl-8">
-          <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-slate-600"></span>
-          <span class="text-xs font-mono text-slate-500 mb-1 block">Aug 2025</span>
-          <p class="text-slate-300">
-            Paper <strong>"Decoding Disinformation"</strong> published in <em class="text-slate-400">Applied Sciences</em>.
-          </p>
-        </div>
-
-        <div class="relative pl-8">
-          <span class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-slate-900 border-2 border-slate-600"></span>
-          <span class="text-xs font-mono text-slate-500 mb-1 block">Nov 2024</span>
-          <p class="text-slate-300">
-            Presented research on hate speech detection at <strong>ICT&amp;KE 2024</strong> in Bangkok.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- RESEARCH INTERESTS -->
-    <section id="research" class="scroll-mt-24 max-w-5xl mx-auto px-4 py-12 fade-section">
-      <h2 class="flex items-center gap-2 text-2xl font-semibold mb-6 text-slate-100">
-        <i class="ph-duotone ph-brain text-accent"></i> Research Interests
-      </h2>
-
-      <div class="grid sm:grid-cols-2 gap-5">
-        <div class="group bg-card border border-slate-800 rounded-xl p-6 hover:border-accent/50 hover:shadow-lg hover:shadow-accent/5 transition duration-300">
-          <div class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-slate-900 transition text-accent">
-            <i class="ph-bold ph-magnifying-glass text-xl"></i>
-          </div>
-          <h3 class="font-semibold mb-2 text-slate-100">Explainable & Robust AI</h3>
-          <p class="text-sm text-slate-400 leading-relaxed">
-            Layer-wise interpretability (LRP), causal rationale stability, and robust evaluation under distribution shift and adversarial perturbations.
-          </p>
-        </div>
-
-        <div class="group bg-card border border-slate-800 rounded-xl p-6 hover:border-accent/50 hover:shadow-lg hover:shadow-accent/5 transition duration-300">
-          <div class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-slate-900 transition text-accent">
-            <i class="ph-bold ph-graph text-xl"></i>
-          </div>
-          <h3 class="font-semibold mb-2 text-slate-100">Neuro-Symbolic Reasoning</h3>
-          <p class="text-sm text-slate-400 leading-relaxed">
-            Bridging neural representations with symbolic constraints and causal abstractions to verify and align model reasoning with its actions.
-          </p>
-        </div>
-
-        <div class="group bg-card border border-slate-800 rounded-xl p-6 hover:border-accent/50 hover:shadow-lg hover:shadow-accent/5 transition duration-300">
-          <div class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-slate-900 transition text-accent">
-            <i class="ph-bold ph-shield-warning text-xl"></i>
-          </div>
-          <h3 class="font-semibold mb-2 text-slate-100">Social Harm Detection</h3>
-          <p class="text-sm text-slate-400 leading-relaxed">
-            Interpretable NLP for misinformation and hate speech detection, emphasizing fairness, reliability, and mitigation of harmful bias.
-          </p>
-        </div>
-
-        <div class="group bg-card border border-slate-800 rounded-xl p-6 hover:border-accent/50 hover:shadow-lg hover:shadow-accent/5 transition duration-300">
-          <div class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-slate-900 transition text-accent">
-            <i class="ph-bold ph-eye text-xl"></i>
-          </div>
-          <h3 class="font-semibold mb-2 text-slate-100">Multimodal Interpretability</h3>
-          <p class="text-sm text-slate-400 leading-relaxed">
-            Extending XAI methods from text to vision systems for real-world monitoring, welfare, environmental, and safety applications.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- DIRECTIONS -->
-    <section id="directions" class="scroll-mt-24 max-w-5xl mx-auto px-4 py-12 fade-section">
-      <h2 class="flex items-center gap-2 text-2xl font-semibold mb-6 text-slate-100">
-        <i class="ph-duotone ph-compass text-accent"></i> Current Research Directions
-      </h2>
-
-      <div class="bg-card/40 border border-slate-800 rounded-xl p-6">
-        <ul class="space-y-4 text-slate-300 text-sm leading-relaxed max-w-3xl">
-          <li>
-            <span class="text-accent font-semibold">• Robust Explainability:</span>
-            Studying stability and faithfulness of explanations under distribution shift and adversarial perturbations.
-          </li>
-          <li>
-            <span class="text-accent font-semibold">• Causal & Neuro-Symbolic AI:</span>
-            Integrating symbolic constraints and causal abstractions into neural pipelines for verifiable reasoning.
-          </li>
-          <li>
-            <span class="text-accent font-semibold">• Social Harm & Misinformation:</span>
-            Building interpretable multilingual NLP systems for hate speech and disinformation detection.
-          </li>
-        </ul>
-
-        <div class="mt-6 flex flex-wrap gap-2">
-          <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Evaluation</span>
-          <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Interpretability</span>
-          <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Robustness</span>
-          <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">Causality</span>
-          <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">NLP</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- PUBLICATIONS -->
-    <section id="publications" class="scroll-mt-24 max-w-5xl mx-auto px-4 py-12 fade-section">
-      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
-        <h2 class="flex items-center gap-2 text-2xl font-semibold text-slate-100">
-          <i class="ph-duotone ph-books text-accent"></i> Selected Publications
-        </h2>
-
-        <div class="flex gap-3 text-xs">
-          <a href="https://scholar.google.com/citations?user=Ns0AbcgAAAAJ" target="_blank"
-             class="text-accent hover:underline flex items-center gap-1" rel="noopener">
-            Google Scholar <i class="ph-bold ph-arrow-up-right"></i>
-          </a>
-          <a href="https://www.semanticscholar.org/author/Steve-Nwaiwu/2335714424" target="_blank"
-             class="text-accent hover:underline flex items-center gap-1" rel="noopener">
-            Semantic Scholar <i class="ph-bold ph-arrow-up-right"></i>
-          </a>
-        </div>
-      </div>
-
-      <div id="pub-list" class="space-y-4"></div>
-      <p class="text-xs text-slate-500 mt-4"></p>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="scroll-mt-24 max-w-5xl mx-auto px-4 py-12 fade-section">
-      <h2 class="flex items-center gap-2 text-2xl font-semibold mb-6 text-slate-100">
-        <i class="ph-duotone ph-paper-plane-tilt text-accent"></i> Contact
-      </h2>
-
-      <div class="grid md:grid-cols-2 gap-5">
-        <div class="bg-card/40 border border-slate-800 rounded-xl p-6">
-          <h3 class="font-semibold text-slate-100 mb-2">Email</h3>
-          <p class="text-sm text-slate-400 mb-4">
-            Best for research collaboration, supervision inquiries, and speaking invitations.
-          </p>
-          <a href="mailto:nwaiwuchinonsosteve@gmail.com"
-             class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-900/50 border border-slate-800 hover:border-accent hover:text-accent transition">
-            <i class="ph-bold ph-envelope"></i> nwaiwuchinonsosteve@gmail.com
-          </a>
-        </div>
-
-        <div class="bg-card/40 border border-slate-800 rounded-xl p-6">
-          <h3 class="font-semibold text-slate-100 mb-2">Profiles</h3>
-          <p class="text-sm text-slate-400 mb-4">
-            Publications, citations, code, and professional activity.
-          </p>
-          <div class="flex flex-wrap gap-2">
-            <a href="https://scholar.google.com/citations?user=Ns0AbcgAAAAJ" target="_blank"
-               class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-900/50 border border-slate-800 hover:border-accent hover:text-accent transition" rel="noopener">
-              <i class="ph-fill ph-graduation-cap"></i> Google Scholar
-            </a>
-            <a href="https://www.semanticscholar.org/author/Steve-Nwaiwu/2335714424" target="_blank"
-               class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-900/50 border border-slate-800 hover:border-accent hover:text-accent transition" rel="noopener">
-              <i class="ph-fill ph-book-open"></i> Semantic Scholar
-            </a>
-            <a href="https://github.com/Stevebankz" target="_blank"
-               class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-900/50 border border-slate-800 hover:border-accent hover:text-accent transition" rel="noopener">
-              <i class="ph-fill ph-github-logo"></i> GitHub
-            </a>
-            <a href="https://linkedin.com/in/steve0147/" target="_blank"
-               class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-900/50 border border-slate-800 hover:border-accent hover:text-accent transition" rel="noopener">
-              <i class="ph-fill ph-linkedin-logo"></i> LinkedIn
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer class="border-t border-slate-800 bg-slate-950 mt-12">
-    <div class="max-w-5xl mx-auto px-4 py-8 text-sm text-slate-500 flex flex-col md:flex-row items-center justify-between gap-4">
-      <div class="flex flex-col items-center md:items-start">
-        <span class="font-semibold text-slate-400">Steve Nwaiwu</span>
-        <span class="text-xs">© <span id="year"></span> All rights reserved.</span>
-      </div>
-
-      <div class="flex flex-wrap justify-center gap-4 text-xs">
-        <a href="https://github.com/Stevebankz" target="_blank" class="hover:text-accent transition" rel="noopener">GitHub</a>
-        <a href="https://linkedin.com/in/steve0147/" target="_blank" class="hover:text-accent transition" rel="noopener">LinkedIn</a>
-        <a href="https://scholar.google.com/citations?user=Ns0AbcgAAAAJ" target="_blank" class="hover:text-accent transition" rel="noopener">Google Scholar</a>
-        <a href="https://www.semanticscholar.org/author/Steve-Nwaiwu/2335714424" target="_blank" class="hover:text-accent transition" rel="noopener">Semantic Scholar</a>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    // 1) Auto year
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // 2) Mobile menu toggle (robust on mobile)
-    const menuBtn = document.getElementById('menuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-
-    function setMenu(open) {
-      mobileMenu.classList.toggle('open', open);
-      menuBtn.setAttribute('aria-expanded', String(open));
-      const icon = menuBtn.querySelector('i');
-      icon.className = open ? 'ph ph-x text-2xl' : 'ph ph-list text-2xl';
-      if (open) {
-        // prevent background scroll when menu is open
-        document.body.style.overflow = 'hidden';
-      } else {
-        document.body.style.overflow = '';
-      }
-    }
-
-    menuBtn.addEventListener('click', () => {
-      const open = !mobileMenu.classList.contains('open');
-      setMenu(open);
-    });
-
-    // Close mobile menu when clicking a link
-    document.querySelectorAll('#mobileMenu a').forEach(a => {
-      a.addEventListener('click', () => setMenu(false));
-    });
-
-    // Close menu on outside tap (mobile-friendly)
-    document.addEventListener('click', (e) => {
-      if (!mobileMenu.classList.contains('open')) return;
-      const clickedInside = mobileMenu.contains(e.target) || menuBtn.contains(e.target);
-      if (!clickedInside) setMenu(false);
-    });
-
-    // Close on Escape
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) setMenu(false);
-    });
-
-    // 3) Publication Data
-    const publications = [
-      {
-        title: "Compressed Causal Reasoning: Quantization and GraphRAG Effects on Interventional and Counterfactual Accuracy",
-        authors: "Steve Nwaiwu, Nipat Jongsawat, Anucha Tungkasthan",
-        venue: "arXiv preprint, 2025",
-        tags: ["Causality", "Quantization"],
-        links: [
-          { label: "arXiv", url: "https://arxiv.org/abs/2512.13725", icon: "ph-link" }
-        ]
-      },
-      {
-        title: "Parameter-efficient fine-tuning for low-resource text classification: a comparative study of LoRA, IA3, and ReFT",
-        authors: "Steve Nwaiwu",
-        venue: "Frontiers in Big Data, vol. 8, 2025",
-        tags: ["PEFT", "LoRA"],
-        links: [
-          { label: "DOI", url: "https://doi.org/10.3389/fdata.2025.1677331", icon: "ph-link" },
-          { label: "Code", url: "https://github.com/Stevebankz/Peft", icon: "ph-code" }
-        ]
-      },
-      {
-        title: "The brittleness of transformer feature fusion: A comparative study of model robustness in engineering misinformation detection",
-        authors: "Steve Nwaiwu, Nipat Jongsawat, Anucha Tungkasthan",
-        venue: "Results in Engineering, vol. 28, 2025",
-        tags: ["Robustness", "NLP"],
-        links: [
-          { label: "DOI", url: "https://doi.org/10.1016/j.rineng.2025.107783", icon: "ph-link" },
-          { label: "Code", url: "https://github.com/Stevebankz/Emc", icon: "ph-code" }
-        ]
-      },
-      {
-        title: "Decoding Disinformation: A Feature-Driven Explainable AI Approach to Multi-Domain Fake News Detection",
-        authors: "Steve Nwaiwu, Nipat Jongsawat, Anucha Tungkasthan",
-        venue: "Applied Sciences, vol. 15(17), 2025",
-        tags: ["XAI", "Fake News"],
-        links: [
-          { label: "DOI", url: "https://doi.org/10.3390/app15179498", icon: "ph-link" }
-        ]
-      },
-      {
-        title: "Fine-Tuned BERT Model for Hate Speech Detection in Political Discourse",
-        authors: "Steve Nwaiwu, Nipat Jongsawat, Anucha Tungkasthan, Jarinya Thaloey",
-        venue: "ICT&KE, 2024",
-        tags: ["Hate Speech", "BERT"],
-        links: [
-          { label: "DOI", url: "https://doi.org/10.1109/ICTKE62841.2024.10787162", icon: "ph-link" }
-        ]
-      }
-    ];
-
-    function renderPublications() {
-      const container = document.getElementById('pub-list');
-      container.innerHTML = '';
-
-      publications.forEach((pub) => {
-        const card = document.createElement('div');
-        card.className = "bg-card/50 border border-slate-800 rounded-xl p-5 hover:border-slate-600 transition group";
-
-        const tagsHtml = (pub.tags || []).map(tag =>
-          `<span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-slate-800 text-slate-400 border border-slate-700">${tag}</span>`
-        ).join('');
-
-        // Mobile-friendly buttons: stack on mobile, row on larger screens
-        const linksHtml = (pub.links || []).map(l =>
-          `<a href="${l.url}" target="_blank" rel="noopener"
-              class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-md bg-slate-800 hover:bg-accent hover:text-slate-900 border border-slate-700 hover:border-accent text-xs transition font-medium w-full sm:w-auto">
-             <i class="ph ${l.icon}"></i> ${l.label}
-           </a>`
-        ).join('');
-
-        card.innerHTML = `
-          <div class="flex flex-col gap-2">
-            <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
-              <h3 class="font-bold text-slate-100 group-hover:text-accent transition">${pub.title}</h3>
-              <span class="hidden sm:flex gap-2 shrink-0">${tagsHtml}</span>
-            </div>
-
-            <div class="text-sm text-slate-400">${pub.authors}</div>
-
-            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mt-1">
-              <div class="text-xs font-mono text-slate-500 bg-slate-900/50 px-2 py-1 rounded w-fit">
-                ${pub.venue}
-              </div>
-              <div class="grid grid-cols-1 sm:flex gap-2">
-                ${linksHtml}
-              </div>
-            </div>
-
-            <div class="sm:hidden flex flex-wrap gap-2 mt-2">${tagsHtml}</div>
-          </div>
-        `;
-        container.appendChild(card);
-      });
-    }
-
-    renderPublications();
-
-    // 4) Fade sections
-    const observerOptions = { threshold: 0.12 };
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, observerOptions);
-
-    document.querySelectorAll('.fade-section').forEach((el) => observer.observe(el));
-
-    // 5) Scroll spy (mobile-safe): IntersectionObserver instead of scroll math
-    const sectionIds = ['about','news','research','directions','publications','contact'];
-    const sections = sectionIds
-      .map(id => document.getElementById(id))
-      .filter(Boolean);
-
-    const allNavLinks = Array.from(document.querySelectorAll('.nav-link'));
-
-    function setActive(id) {
-      allNavLinks.forEach(link => {
-        link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
-      });
-    }
-
-    // choose section nearest to top using rootMargin
-    const spy = new IntersectionObserver((entries) => {
-      const visible = entries
-        .filter(e => e.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-
-      if (visible.length) setActive(visible[0].target.id);
-    }, {
-      // top area accounts for fixed header; bottom reduces noise
-      root: null,
-      rootMargin: '-30% 0px -60% 0px',
-      threshold: [0.08, 0.12, 0.2, 0.3]
-    });
-
-    sections.forEach(s => spy.observe(s));
-
-    // Set initial active state
-    setActive('about');
-  </script>
-
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-header">
+<div class="wrap navbar">
+<a href="#about" class="brand">Steve <span>Nwaiwu.</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
+<nav id="navigation" aria-label="Main navigation">
+<a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#news">News</a><a href="#contact">Contact</a>
+</nav>
+<button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch colour theme"><span aria-hidden="true">◐</span></button>
+<a class="button small primary nav-cv" href="cv.pdf" target="_blank" rel="noopener">CV ↗</a>
+</div>
+</header>
+<main id="main">
+<section id="about" class="hero wrap">
+<div class="hero-copy">
+<p class="eyebrow"><span class="dot"></span> AI researcher · PhD student</p>
+<h1>Steve Nwaiwu<span>.</span></h1>
+<p class="hero-statement">Reliable intelligence for complex, high-stakes decisions.</p>
+<p class="intro">I study how artificial intelligence can be made more reliable, interpretable and accountable — from language models and autonomous agents to financial markets and real-world decision systems.</p>
+<p class="affiliation">Walailak University, Thailand</p>
+<div class="actions"><a class="button primary" href="#research">Explore research <span aria-hidden="true">↓</span></a><a class="button outline" href="cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a></div>
+<div class="profile-links"><a href="https://scholar.google.com/citations?user=Ns0AbcgAAAAJ">Google Scholar ↗</a><a href="https://github.com/Stevebankz">GitHub ↗</a><a href="https://linkedin.com/in/steve0147/">LinkedIn ↗</a></div>
+</div>
+<figure class="portrait"><img src="portrait.webp" width="1000" height="1000" alt="Professional portrait of Steve Nwaiwu" fetchpriority="high"><figcaption><span>Steve Nwaiwu</span><span>Research · Applied AI</span></figcaption></figure>
+</section>
+<section class="research-band"><div class="wrap band-inner"><p>Research focus</p><span>Trustworthy AI</span><span>Agentic Systems</span><span>Financial ML</span><span>AI Governance</span></div></section>
+<section id="research" class="wrap section">
+<header class="section-head"><div><p class="eyebrow">Research</p><h2>Selected research projects</h2></div><p>Investigating how intelligent systems reason, interact and fail under consequential conditions.</p></header>
+<div class="project-grid">
+<article class="project featured"><div class="project-type">Agentic AI / Finance</div><h3>Model Monoculture and Liquidity Fragility in LLM Trading Agents</h3><p>Controlled market simulations examining how model diversity and synchronized trading decisions affect liquidity and systemic AI risk.</p><p class="status"><span class="dot"></span> Research manuscript</p></article>
+<article class="project"><div class="project-type">AI safety / Governance</div><h3>From Language to Motion: Governance Gaps in Vision–Language–Action Robot Safety</h3><p>Evaluating how governance instruments address learned-control failure modes in embodied AI systems.</p><a class="text-link" href="https://github.com/Stevebankz/vla-robotics-governance-assurance">Replication package ↗</a></article>
+<article class="project"><div class="project-type">Financial ML / PhD</div><h3>Revision-Aware Financial Decision Intelligence</h3><p>Exploring how point-in-time information, subsequent revisions and market regimes affect the reliability of financial decisions.</p><p class="status"><span class="dot"></span> Ongoing doctoral research</p></article>
+<article class="project"><div class="project-type">Verifiable AI / NLP</div><h3>Engineering Regulatory Claim Verification</h3><p>Developing evidence-grounded approaches to verifying regulatory claims and identifying when a system should abstain.</p><p class="status"><span class="dot"></span> Research in development</p></article>
+<article class="project"><div class="project-type">Causal AI / Reasoning</div><h3>Compressed Causal Reasoning</h3><p>Studying how quantization and graph-based retrieval affect interventional and counterfactual accuracy.</p><a class="text-link" href="https://arxiv.org/abs/2512.13725">Read preprint ↗</a></article>
+<article class="project"><div class="project-type">NLP / Efficient learning</div><h3>Parameter-Efficient Fine-Tuning</h3><p>Comparing LoRA, IA3 and ReFT for low-resource text classification and efficient adaptation.</p><a class="text-link" href="https://doi.org/10.3389/fdata.2025.1677331">Published paper ↗</a> · <a class="text-link" href="https://github.com/Stevebankz/Peft">Code ↗</a></article>
+</div>
+<div class="interests"><h3>Research interests</h3><ul><li><strong>Trustworthy & explainable AI</strong><span>Robustness, causal interpretability and evidence-grounded evaluation.</span></li><li><strong>Agentic systems & LLMs</strong><span>Collective behaviour, reliability and correlated failures.</span></li><li><strong>Financial machine learning</strong><span>Point-in-time data, market simulation and decision intelligence.</span></li><li><strong>AI safety & governance</strong><span>Assurance, regulatory verification and embodied AI.</span></li><li><strong>Neuro-symbolic reasoning</strong><span>Symbolic constraints, causal abstraction and counterfactual reasoning.</span></li><li><strong>Multilingual NLP</strong><span>Low-resource learning, misinformation and harmful content detection.</span></li></ul></div>
+</section>
+<section id="publications" class="section tinted">
+<div class="wrap">
+<header class="section-head"><div><p class="eyebrow">Scholarship</p><h2>Selected publications</h2></div><div class="scholar-links"><a href="https://scholar.google.com/citations?user=Ns0AbcgAAAAJ">Google Scholar ↗</a><a href="https://www.semanticscholar.org/author/Steve-Nwaiwu/2335714424">Semantic Scholar ↗</a></div></header>
+<div class="filters" hidden><label class="search-label">Search publications<input id="pub-search" type="search" placeholder="Title, author or topic"></label><label>Year<select id="pub-year"><option value="">All years</option><option>2025</option><option>2024</option></select></label><label>Type<select id="pub-type"><option value="">All types</option><option>Journal article</option><option>Preprint</option><option>Conference paper</option></select></label></div>
+<p id="pub-count" class="count" aria-live="polite"></p>
+<div id="pub-list">
+<article class="publication" data-year="2025" data-type="Preprint"><div class="pub-meta">2025 · Preprint</div><div><h3>Compressed Causal Reasoning: Quantization and GraphRAG Effects on Interventional and Counterfactual Accuracy</h3><p class="authors"><strong>Steve Nwaiwu</strong>, Nipat Jongsawat, Anucha Tungkasthan</p><p class="venue">arXiv preprint, 2025</p><div class="pub-bottom"><div class="tags"><span>Causality</span><span>Quantization</span></div><div class="pub-links"><a href="https://arxiv.org/abs/2512.13725" class="text-link">arXiv ↗</a></div></div></div></article>
+<article class="publication" data-year="2025" data-type="Journal article"><div class="pub-meta">2025 · Journal article</div><div><h3>Parameter-efficient fine-tuning for low-resource text classification: a comparative study of LoRA, IA3, and ReFT</h3><p class="authors"><strong>Steve Nwaiwu</strong></p><p class="venue">Frontiers in Big Data, vol. 8, 2025</p><div class="pub-bottom"><div class="tags"><span>PEFT</span><span>LoRA</span></div><div class="pub-links"><a href="https://doi.org/10.3389/fdata.2025.1677331" class="text-link">DOI ↗</a> <a href="https://github.com/Stevebankz/Peft" class="text-link">Code ↗</a></div></div></div></article>
+<article class="publication" data-year="2025" data-type="Journal article"><div class="pub-meta">2025 · Journal article</div><div><h3>The brittleness of transformer feature fusion: A comparative study of model robustness in engineering misinformation detection</h3><p class="authors"><strong>Steve Nwaiwu</strong>, Nipat Jongsawat, Anucha Tungkasthan</p><p class="venue">Results in Engineering, vol. 28, 2025</p><div class="pub-bottom"><div class="tags"><span>Robustness</span><span>NLP</span></div><div class="pub-links"><a href="https://doi.org/10.1016/j.rineng.2025.107783" class="text-link">DOI ↗</a> <a href="https://github.com/Stevebankz/Emc" class="text-link">Code ↗</a></div></div></div></article>
+<article class="publication" data-year="2025" data-type="Journal article"><div class="pub-meta">2025 · Journal article</div><div><h3>Decoding Disinformation: A Feature-Driven Explainable AI Approach to Multi-Domain Fake News Detection</h3><p class="authors"><strong>Steve Nwaiwu</strong>, Nipat Jongsawat, Anucha Tungkasthan</p><p class="venue">Applied Sciences, vol. 15(17), 2025</p><div class="pub-bottom"><div class="tags"><span>XAI</span><span>Fake News</span></div><div class="pub-links"><a href="https://doi.org/10.3390/app15179498" class="text-link">DOI ↗</a></div></div></div></article>
+<article class="publication" data-year="2024" data-type="Conference paper"><div class="pub-meta">2024 · Conference paper</div><div><h3>Fine-Tuned BERT Model for Hate Speech Detection in Political Discourse</h3><p class="authors"><strong>Steve Nwaiwu</strong>, Nipat Jongsawat, Anucha Tungkasthan, Jarinya Thaloey</p><p class="venue">ICT&amp;KE, 2024</p><div class="pub-bottom"><div class="tags"><span>Hate Speech</span><span>BERT</span></div><div class="pub-links"><a href="https://doi.org/10.1109/ICTKE62841.2024.10787162" class="text-link">DOI ↗</a></div></div></div></article>
+</div>
+</div>
+</section>
+<section id="experience" class="wrap section">
+<header class="section-head"><div><p class="eyebrow">Background</p><h2>Education & experience</h2></div><a class="text-link" href="cv.pdf">View full CV ↗</a></header>
+<div class="experience-grid">
+<div><h3>Education</h3><div class="timeline"><article><time>2026 – Present</time><h4>PhD in Artificial Intelligence</h4><p>Walailak University · Thailand</p></article><article><time>2024 – 2025</time><h4>MSc (Research), Data & Information Science</h4><p>Rajamangala University of Technology Thanyaburi</p></article><article><time>2020 – 2024</time><h4>BSc (Honours), Data Analytics & Management</h4></article></div></div>
+<div><h3>Selected professional experience</h3><div class="timeline"><article><time>2024 – 2025</time><h4>Graduate Teaching Assistant</h4><p>Rajamangala University of Technology Thanyaburi</p></article><article><time>2023</time><h4>AI & Data Analyst</h4><p>Academic Resources Institute, RMUTT</p></article><article><time>2020 – 2023</time><h4>Web Developer</h4><p>Optice Tech LLC</p></article></div></div>
+</div>
+<div class="skills"><h3>Technical toolkit</h3><p>Python, SQL, PyTorch, scikit-learn, Hugging Face, LLMs, RAG, model fine-tuning, statistical testing, time-series analysis and reproducible experimentation.</p></div>
+</section>
+<section id="news" class="section tinted"><div class="wrap">
+<header class="section-head"><div><p class="eyebrow">Updates</p><h2>Recent news</h2></div></header>
+<div class="news-list">
+<article><time datetime="2026-12">Dec 2026</time><p>Released the Phase 3 <a href="https://github.com/Stevebankz/vla-robotics-governance-assurance">replication package</a> for research on VLA robot safety governance.</p></article>
+<article><time datetime="2025-12">Dec 2025</time><p>Posted <a href="https://arxiv.org/abs/2512.13725">Compressed Causal Reasoning</a> on arXiv.</p></article>
+<article><time datetime="2025-12">Dec 2025</time><p>Published <a href="https://doi.org/10.3389/fdata.2025.1677331">parameter-efficient fine-tuning</a> research in Frontiers in Big Data.</p></article>
+<article><time datetime="2025-10">Oct 2025</time><p>Published <a href="https://doi.org/10.1016/j.rineng.2025.107783">The brittleness of transformer feature fusion</a> in Results in Engineering.</p></article>
+<article><time datetime="2025-08">Aug 2025</time><p>Published <a href="https://doi.org/10.3390/app15179498">Decoding Disinformation</a> in Applied Sciences.</p></article>
+<article><time datetime="2024-11">Nov 2024</time><p>Presented hate speech detection research at ICT&amp;KE 2024 in Bangkok.</p></article>
+</div>
+</div></section>
+<section id="contact" class="wrap section contact">
+<div><p class="eyebrow">Contact</p><h2>Let’s work together.</h2><p>Open to research collaborations, fellowship opportunities, applied AI roles and conversations about reliable intelligent systems.</p><a class="button primary" href="mailto:nwaiwuchinonsosteve@gmail.com">Email me ↗</a></div>
+<div class="contact-links"><a href="mailto:nwaiwuchinonsosteve@gmail.com">nwaiwuchinonsosteve@gmail.com <span>↗</span></a><a href="https://scholar.google.com/citations?user=Ns0AbcgAAAAJ">Google Scholar <span>↗</span></a><a href="https://www.semanticscholar.org/author/Steve-Nwaiwu/2335714424">Semantic Scholar <span>↗</span></a><a href="https://github.com/Stevebankz">GitHub <span>↗</span></a><a href="https://linkedin.com/in/steve0147/">LinkedIn <span>↗</span></a></div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> Steve Nwaiwu.</span><a href="#about">Back to top ↑</a></div></footer>
 </body>
 </html>
