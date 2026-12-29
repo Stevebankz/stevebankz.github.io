@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Steve Nwaiwu — AI Research & Decision Intelligence</title>
 <meta name="description" content="Steve Nwaiwu, AI researcher and PhD student at Walailak University. Research in trustworthy AI, machine learning, financial decision intelligence and AI governance.">
-<meta name="theme-color" content="#f8f7f4">
+<meta name="theme-color" content="#0a1224">
 <meta property="og:title" content="Steve Nwaiwu — AI Research & Decision Intelligence">
 <meta property="og:description" content="Research on reliable intelligent systems for complex, high-stakes decisions.">
 <meta property="og:type" content="website">
@@ -16,7 +16,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script src="script.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Steve Nwaiwu","url":"https://stevebankz.github.io/","image":"https://stevebankz.github.io/portrait.webp","jobTitle":"AI Researcher and PhD Student","affiliation":{"@type":"CollegeOrUniversity","name":"Walailak University"},"sameAs":["https://scholar.google.com/citations?user=Ns0AbcgAAAAJ","https://www.semanticscholar.org/author/Steve-Nwaiwu/2335714424","https://github.com/Stevebankz","https://linkedin.com/in/steve0147/"]}</script>
@@ -25,38 +25,38 @@
 <a href="#main" class="skip">Skip to content</a>
 <header class="site-header">
 <div class="wrap navbar">
-<a href="#about" class="brand">Steve <span>Nwaiwu.</span></a>
+<a href="#about" class="brand"><span class="brand-mark">SN<span>.</span></span><span class="brand-name">Steve Nwaiwu</span></a>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
 <nav id="navigation" aria-label="Main navigation">
 <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#news">News</a><a href="#contact">Contact</a>
 </nav>
-<button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch colour theme"><span aria-hidden="true">◐</span></button>
+<button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch colour theme"><span aria-hidden="true">◐</span></button>
 <a class="button small primary nav-cv" href="cv.pdf" target="_blank" rel="noopener">CV ↗</a>
 </div>
 </header>
 <main id="main">
-<section id="about" class="hero wrap">
+<section id="about" class="hero"><canvas id="network-canvas" aria-hidden="true"></canvas><div class="hero-surface"></div><div class="wrap hero-layout">
 <div class="hero-copy">
 <p class="eyebrow"><span class="dot"></span> AI researcher · Ph.D.</p>
-<h1>Steve Nwaiwu<span>.</span></h1>
+<h1>Steve <span>Nwaiwu.</span></h1>
 <p class="hero-statement">Reliable intelligence for complex, high-stakes decisions.</p>
 <p class="intro">I study how artificial intelligence can be made more reliable, interpretable and accountable — from language models and autonomous agents to financial markets and real-world decision systems.</p>
 <p class="affiliation">Walailak University, Thailand</p>
 <div class="actions"><a class="button primary" href="#research">Explore research <span aria-hidden="true">↓</span></a><a class="button outline" href="cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a></div>
 <div class="profile-links"><a href="https://scholar.google.com/citations?user=Ns0AbcgAAAAJ">Google Scholar ↗</a><a href="https://github.com/Stevebankz">GitHub ↗</a><a href="https://linkedin.com/in/steve0147/">LinkedIn ↗</a></div>
 </div>
-<figure class="portrait"><img src="portrait.webp" width="1000" height="1000" alt="Professional portrait of Steve Nwaiwu" fetchpriority="high"><figcaption><span>Steve Nwaiwu</span><span>Research · Applied AI</span></figcaption></figure>
+<div class="hero-visual"><figure class="portrait"><img src="portrait.webp" width="1000" height="1000" alt="Professional portrait of Steve Nwaiwu" fetchpriority="high"><figcaption><span>Steve Nwaiwu</span><span>Research · Applied AI</span></figcaption></figure></div></div><div class="wrap hero-footer"><a href="#research">Explore the work <span aria-hidden="true">↓</span></a><button type="button" id="motion-toggle" class="motion-control" hidden>Pause animation</button></div>
 </section>
 <section class="research-band"><div class="wrap band-inner"><p>Research focus</p><span>Trustworthy AI</span><span>Agentic Systems</span><span>Financial ML</span><span>AI Governance</span></div></section>
 <section id="research" class="wrap section">
-<header class="section-head"><div><p class="eyebrow">Research</p><h2>Selected research projects</h2></div><p>Investigating how intelligent systems reason, interact and fail under consequential conditions.</p></header>
-<div class="project-grid">
-<article class="project featured"><div class="project-type">Agentic AI / Finance</div><h3>Model Monoculture and Liquidity Fragility in LLM Trading Agents</h3><p>Controlled market simulations examining how model diversity and synchronized trading decisions affect liquidity and systemic AI risk.</p><p class="status"><span class="dot"></span> Research manuscript</p></article>
-<article class="project"><div class="project-type">AI safety / Governance</div><h3>From Language to Motion: Governance Gaps in Vision–Language–Action Robot Safety</h3><p>Evaluating how governance instruments address learned-control failure modes in embodied AI systems.</p><a class="text-link" href="https://github.com/Stevebankz/vla-robotics-governance-assurance">Replication package ↗</a></article>
-<article class="project"><div class="project-type">Financial ML / PhD</div><h3>Revision-Aware Financial Decision Intelligence</h3><p>Exploring how point-in-time information, subsequent revisions and market regimes affect the reliability of financial decisions.</p><p class="status"><span class="dot"></span> Ongoing doctoral research</p></article>
-<article class="project"><div class="project-type">Verifiable AI / NLP</div><h3>Engineering Regulatory Claim Verification</h3><p>Developing evidence-grounded approaches to verifying regulatory claims and identifying when a system should abstain.</p><p class="status"><span class="dot"></span> Research in development</p></article>
-<article class="project"><div class="project-type">Causal AI / Reasoning</div><h3>Compressed Causal Reasoning</h3><p>Studying how quantization and graph-based retrieval affect interventional and counterfactual accuracy.</p><a class="text-link" href="https://arxiv.org/abs/2512.13725">Read preprint ↗</a></article>
-<article class="project"><div class="project-type">NLP / Efficient learning</div><h3>Parameter-Efficient Fine-Tuning</h3><p>Comparing LoRA, IA3 and ReFT for low-resource text classification and efficient adaptation.</p><p class="status"><a class="text-link" href="https://doi.org/10.3389/fdata.2025.1677331">Published paper ↗</a> · <a class="text-link" href="https://github.com/Stevebankz/Peft">Code ↗</a></p></article>
+<header class="section-head"><div><p class="eyebrow">Research</p><h2>Selected research projects</h2></div><p>Investigating how intelligent systems reason, interact and fail under consequential conditions. Visuals are conceptual illustrations.</p></header>
+<div class="project-controls" hidden aria-label="Filter research projects"><button type="button" data-filter="all" aria-pressed="true">All research</button><button type="button" data-filter="finance" aria-pressed="false">Finance</button><button type="button" data-filter="safety" aria-pressed="false">AI safety &amp; governance</button><button type="button" data-filter="reasoning" aria-pressed="false">Reasoning &amp; NLP</button></div><div class="project-grid">
+<article class="project featured" data-category="finance"><div class="project-art art-market" aria-hidden="true"><canvas data-art="market"></canvas></div><div class="project-type">Agentic AI / Finance</div><h3>Model Monoculture and Liquidity Fragility in LLM Trading Agents</h3><p>Controlled market simulations examining how model diversity and synchronized trading decisions affect liquidity and systemic AI risk.</p><p class="status"><span class="dot"></span> Research manuscript</p></article>
+<article class="project" data-category="safety"><div class="project-art art-robotics" aria-hidden="true"><canvas data-art="robotics"></canvas></div><div class="project-type">AI safety / Governance</div><h3>From Language to Motion: Governance Gaps in Vision–Language–Action Robot Safety</h3><p>Evaluating how governance instruments address learned-control failure modes in embodied AI systems.</p><a class="text-link" href="https://github.com/Stevebankz/vla-robotics-governance-assurance">Replication package ↗</a></article>
+<article class="project" data-category="finance"><div class="project-art art-regimes" aria-hidden="true"><canvas data-art="regimes"></canvas></div><div class="project-type">Financial ML / PhD</div><h3>Revision-Aware Financial Decision Intelligence</h3><p>Exploring how point-in-time information, subsequent revisions and market regimes affect the reliability of financial decisions.</p><p class="status"><span class="dot"></span> Ongoing doctoral research</p></article>
+<article class="project" data-category="safety"><div class="project-art art-verification" aria-hidden="true"><canvas data-art="verification"></canvas></div><div class="project-type">Verifiable AI / NLP</div><h3>Engineering Regulatory Claim Verification</h3><p>Developing evidence-grounded approaches to verifying regulatory claims and identifying when a system should abstain.</p><p class="status"><span class="dot"></span> Research in development</p></article>
+<article class="project" data-category="reasoning"><div class="project-art art-causality" aria-hidden="true"><canvas data-art="causality"></canvas></div><div class="project-type">Causal AI / Reasoning</div><h3>Compressed Causal Reasoning</h3><p>Studying how quantization and graph-based retrieval affect interventional and counterfactual accuracy.</p><a class="text-link" href="https://arxiv.org/abs/2512.13725">Read preprint ↗</a></article>
+<article class="project" data-category="reasoning"><div class="project-art art-adaptation" aria-hidden="true"><canvas data-art="adaptation"></canvas></div><div class="project-type">NLP / Efficient learning</div><h3>Parameter-Efficient Fine-Tuning</h3><p>Comparing LoRA, IA3 and ReFT for low-resource text classification and efficient adaptation.</p><p class="status"><a class="text-link" href="https://doi.org/10.3389/fdata.2025.1677331">Published paper ↗</a> · <a class="text-link" href="https://github.com/Stevebankz/Peft">Code ↗</a></p></article>
 </div>
 <div class="interests"><h3>Research interests</h3><ul><li><strong>Trustworthy & explainable AI</strong><span>Robustness, causal interpretability and evidence-grounded evaluation.</span></li><li><strong>Agentic systems & LLMs</strong><span>Collective behaviour, reliability and correlated failures.</span></li><li><strong>Financial machine learning</strong><span>Point-in-time data, market simulation and decision intelligence.</span></li><li><strong>AI safety & governance</strong><span>Assurance, regulatory verification and embodied AI.</span></li><li><strong>Neuro-symbolic reasoning</strong><span>Symbolic constraints, causal abstraction and counterfactual reasoning.</span></li><li><strong>Multilingual NLP</strong><span>Low-resource learning, misinformation and harmful content detection.</span></li></ul></div>
 </section>
