@@ -88,7 +88,7 @@ function drawNetwork(t=0){
  }
  for(const p of nodes){const radius=1.2+p.depth*2;c.fillStyle=light?'rgba(32,110,116,.65)':'rgba(142,240,229,.82)';c.beginPath();c.arc(p.x,p.y,radius,0,Math.PI*2);c.fill();if(p.depth>.82){c.fillStyle=light?'rgba(50,100,143,.1)':'rgba(119,190,255,.12)';c.beginPath();c.arc(p.x,p.y,8,0,Math.PI*2);c.fill()}}
 }
-function syncMotion(){motion.textContent=paused?'Play animation':'Pause animation';motion.setAttribute('aria-pressed',String(paused));}
+function syncMotion(){motion.textContent=paused?'Play animation':'Pause animation';motion.setAttribute('aria-pressed',String(paused));hero.classList.toggle('motion-paused',paused);}
 function tick(time){if(paused||!visible||document.hidden){frame=0;return;}if(!prev)prev=time;offset+=Math.min(time-prev,40);prev=time;drawNetwork(offset);frame=requestAnimationFrame(tick);}
 function start(){if(!frame&&!paused&&visible&&!document.hidden){prev=0;frame=requestAnimationFrame(tick)}}
 function stop(){if(frame)cancelAnimationFrame(frame);frame=0;prev=0}
