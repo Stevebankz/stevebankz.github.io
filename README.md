@@ -1,12 +1,13 @@
 # Steve Nwaiwu — research portfolio
-A responsive, static academic portfolio for GitHub Pages. No build step required.
+
+The live academic portfolio is hosted at https://stevebankz.github.io/. The root of the main branch contains the approved website; no build step is required.
 
 ## Update the website
-- `index.html`: biographical details, project descriptions, publication records, news and professional experience.
+- `index.html`: biographical details, research projects, publications, news and professional experience.
 - `styles.css`: layout, colour tokens, light/dark themes and responsive design.
-- `script.js`: menu, theme preference and publication filters. Core content remains visible without JavaScript.
-- `portrait.webp`: optimized professional portrait.
-- `cv.pdf`: public-facing CV (personal phone number removed).
+- `script.js`: navigation, theme preferences, project filters and animated network.
+- `portrait-v3.webp`: optimized professional portrait.
+- `cv.pdf`: public-facing CV.
 - `robots.txt`, `sitemap.xml`, `favicon.svg`: discovery and visual identity.
 
 Preview locally: `python3 -m http.server 8000` and open http://localhost:8000.
