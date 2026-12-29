@@ -4,8 +4,8 @@ The live academic portfolio is hosted at https://stevebankz.github.io/. The root
 
 ## Update the website
 - `index.html`: biographical details, research projects, publications, news and professional experience.
-- `styles.css`: layout, colour tokens, light/dark themes and responsive design.
-- `script.js`: navigation, theme preferences, project filters and animated network.
+- `portfolio-0dee9b3.css`: layout, colour tokens, light/dark themes and responsive design.
+- `portfolio-7645495.js`: navigation, theme preferences, project filters and animated network.
 - `portrait-v3.webp`: optimized professional portrait.
 - `cv.pdf`: public-facing CV.
 - `robots.txt`, `sitemap.xml`, `favicon.svg`: discovery and visual identity.
